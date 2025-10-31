@@ -1,0 +1,38 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+*.env
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# IDE / Editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration
+config.ini
+secrets.toml
+
+# macOS
+.DS_Store
