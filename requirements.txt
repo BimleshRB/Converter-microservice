@@ -1,6 +1,8 @@
 fastapi
-uvicorn
-pymupdf
+uvicorn[standard]
+gunicorn
+pydantic-settings
+PyMuPDF
 pandas
 openpyxl
 imagekitio
